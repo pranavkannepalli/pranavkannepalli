@@ -42,11 +42,11 @@ Older builds, back when every line was hand-written. Kept public on purpose.
 ### Recently
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#558](https://github.com/hexera-core/hexera-platform/pull/558) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
-2. 🎉 Merged PR [#557](https://github.com/hexera-core/hexera-platform/pull/557) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
-3. 💪 Opened PR [#558](https://github.com/hexera-core/hexera-platform/pull/558) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
-4. 💪 Opened PR [#557](https://github.com/hexera-core/hexera-platform/pull/557) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
-5. ❌ Closed PR [#550](https://github.com/hexera-core/hexera-platform/pull/550) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
+1. 🗣 Commented on [#565](https://github.com/hexera-core/hexera-platform/pull/565#issuecomment-7270842785) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
+2. 💪 Opened PR [#565](https://github.com/hexera-core/hexera-platform/pull/565) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
+3. 💪 Opened PR [#564](https://github.com/hexera-core/hexera-platform/pull/564) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
+4. 💪 Opened PR [#563](https://github.com/hexera-core/hexera-platform/pull/563) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
+5. 💪 Opened PR [#562](https://github.com/hexera-core/hexera-platform/pull/562) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
 <!--END_SECTION:activity-->
 
 <sub>This list updates itself. So does the rest of the work.</sub>

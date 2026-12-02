@@ -42,11 +42,11 @@ Older builds, back when every line was hand-written. Kept public on purpose.
 ### Recently
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#582](https://github.com/hexera-core/hexera-platform/pull/582#issuecomment-7297080513) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
-2. 🗣 Commented on [#581](https://github.com/hexera-core/hexera-platform/pull/581#issuecomment-7297000626) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
-3. 🎉 Merged PR [#568](https://github.com/hexera-core/hexera-platform/pull/568) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
-4. 🗣 Commented on [#581](https://github.com/hexera-core/hexera-platform/pull/581#issuecomment-7295078180) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
-5. 🎉 Merged PR [#576](https://github.com/hexera-core/hexera-platform/pull/576) in [hexera-core/hexera-platform](https://github.com/hexera-core/hexera-platform)
+1. 🎉 Merged PR [#294](https://github.com/perceo-ai/conductor-arch/pull/294) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+2. 🗣 Commented on [#294](https://github.com/perceo-ai/conductor-arch/pull/294#issuecomment-7335312960) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+3. 🗣 Commented on [#294](https://github.com/perceo-ai/conductor-arch/pull/294#issuecomment-7335157914) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+4. 🗣 Commented on [#294](https://github.com/perceo-ai/conductor-arch/pull/294#issuecomment-7334519143) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+5. 💪 Opened PR [#294](https://github.com/perceo-ai/conductor-arch/pull/294) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
 <!--END_SECTION:activity-->
 
 <sub>This list updates itself. So does the rest of the work.</sub>

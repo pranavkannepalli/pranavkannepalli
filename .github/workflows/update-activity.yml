@@ -13,10 +13,67 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      # Builds the "Recently" list from public activity, skipping any repo in EXCLUDE.
       - name: Update README with recent activity
-        uses: jamesgeorge007/github-activity-readme@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: actions/github-script@v7
         with:
-          COMMIT_MSG: "chore: refresh recent activity"
-          MAX_LINES: 5
+          script: |
+            const fs = require('fs');
+            const EXCLUDE = [/^hexera-core\//i]; // never show Hexera activity
+            const MAX = 5;
+
+            const events = await github.paginate(
+              github.rest.activity.listPublicEventsForUser,
+              { username: context.repo.owner, per_page: 100 }
+            );
+
+            const repoLink = (name) => `[${name}](https://github.com/${name})`;
+            const lines = [];
+            for (const e of events) {
+              if (lines.length >= MAX) break;
+              const repo = e.repo.name;
+              if (EXCLUDE.some((r) => r.test(repo))) continue;
+              const p = e.payload || {};
+              const prNum = p.number || (p.pull_request && p.pull_request.number);
+              const prUrl = `https://github.com/${repo}/pull/${prNum}`;
+              let line = null;
+              if (e.type === 'IssueCommentEvent' && p.issue) {
+                const url = (p.comment && p.comment.html_url) || `https://github.com/${repo}/issues/${p.issue.number}`;
+                line = `🗣 Commented on [#${p.issue.number}](${url}) in ${repoLink(repo)}`;
+              } else if (e.type === 'IssuesEvent' && p.issue && ['opened', 'closed', 'reopened'].includes(p.action)) {
+                const verb = { opened: '❗️ Opened', closed: '✔️ Closed', reopened: '🔓 Reopened' }[p.action];
+                line = `${verb} issue [#${p.issue.number}](https://github.com/${repo}/issues/${p.issue.number}) in ${repoLink(repo)}`;
+              } else if (e.type === 'PullRequestEvent' && prNum && p.action === 'opened') {
+                line = `💪 Opened PR [#${prNum}](${prUrl}) in ${repoLink(repo)}`;
+              } else if (e.type === 'PullRequestEvent' && prNum && p.action === 'closed') {
+                const merged = p.pull_request && p.pull_request.merged;
+                line = `${merged ? '🎉 Merged' : '❌ Closed'} PR [#${prNum}](${prUrl}) in ${repoLink(repo)}`;
+              } else if (e.type === 'ReleaseEvent' && p.release) {
+                line = `🚀 Released ${p.release.tag_name} in ${repoLink(repo)}`;
+              } else if (e.type === 'CreateEvent' && p.ref_type === 'repository') {
+                line = `🆕 Created ${repoLink(repo)}`;
+              }
+              if (line) lines.push(`${lines.length + 1}. ${line}`);
+            }
+
+            if (lines.length === 0) {
+              core.info('No public activity to show; leaving README unchanged.');
+              return;
+            }
+
+            const start = '<!--START_SECTION:activity-->';
+            const end = '<!--END_SECTION:activity-->';
+            const readme = fs.readFileSync('README.md', 'utf8');
+            const next = readme.replace(
+              new RegExp(`${start}[\\s\\S]*?${end}`),
+              `${start}\n${lines.join('\n')}\n${end}`
+            );
+            if (next !== readme) fs.writeFileSync('README.md', next);
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "chore: refresh recent activity" && git push)

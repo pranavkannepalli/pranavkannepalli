@@ -42,11 +42,11 @@ Older builds, back when every line was hand-written. Kept public on purpose.
 ### Recently
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#302](https://github.com/perceo-ai/conductor-arch/pull/302#issuecomment-7816600012) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
-2. 💪 Opened PR [#302](https://github.com/perceo-ai/conductor-arch/pull/302) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
-3. ❌ Closed PR [#301](https://github.com/perceo-ai/conductor-arch/pull/301) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
-4. ❌ Closed PR [#300](https://github.com/perceo-ai/conductor-arch/pull/300) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
-5. 🗣 Commented on [#299](https://github.com/perceo-ai/conductor-arch/pull/299#issuecomment-7598477304) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+1. 💪 Opened PR [#84](https://github.com/perceo-ai/archivum/pull/84) in [perceo-ai/archivum](https://github.com/perceo-ai/archivum)
+2. 🗣 Commented on [#302](https://github.com/perceo-ai/conductor-arch/pull/302#issuecomment-7816600012) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+3. 💪 Opened PR [#302](https://github.com/perceo-ai/conductor-arch/pull/302) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+4. ❌ Closed PR [#301](https://github.com/perceo-ai/conductor-arch/pull/301) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+5. ❌ Closed PR [#300](https://github.com/perceo-ai/conductor-arch/pull/300) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
 <!--END_SECTION:activity-->
 
 <sub>This list updates itself. So does the rest of the work.</sub>

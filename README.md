@@ -42,11 +42,11 @@ Older builds, back when every line was hand-written. Kept public on purpose.
 ### Recently
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#522](https://github.com/perceo-ai/conductor-arch/pull/522#issuecomment-8078660797) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
-2. 💪 Opened PR [#708](https://github.com/hexera-org/hexera-platform/pull/708) in [hexera-org/hexera-platform](https://github.com/hexera-org/hexera-platform)
-3. 💪 Opened PR [#522](https://github.com/perceo-ai/conductor-arch/pull/522) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
-4. 🗣 Commented on [#521](https://github.com/perceo-ai/conductor-arch/pull/521#issuecomment-8068728149) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
-5. 🗣 Commented on [#521](https://github.com/perceo-ai/conductor-arch/pull/521#issuecomment-8066837496) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+1. 🗣 Commented on [#535](https://github.com/perceo-ai/conductor-arch/pull/535#issuecomment-8111904731) in [perceo-ai/conductor-arch](https://github.com/perceo-ai/conductor-arch)
+2. ❌ Closed PR [#92](https://github.com/perceo-ai/archivum/pull/92) in [perceo-ai/archivum](https://github.com/perceo-ai/archivum)
+3. 🗣 Commented on [#92](https://github.com/perceo-ai/archivum/pull/92#issuecomment-8111427474) in [perceo-ai/archivum](https://github.com/perceo-ai/archivum)
+4. ❌ Closed PR [#91](https://github.com/perceo-ai/archivum/pull/91) in [perceo-ai/archivum](https://github.com/perceo-ai/archivum)
+5. 🗣 Commented on [#92](https://github.com/perceo-ai/archivum/pull/92#issuecomment-8111427190) in [perceo-ai/archivum](https://github.com/perceo-ai/archivum)
 <!--END_SECTION:activity-->
 
 <sub>This list updates itself. So does the rest of the work.</sub>
